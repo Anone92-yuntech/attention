@@ -1,3 +1,4 @@
+# Maintainer: guanboLu
 """Shoulder-selected OC-SORT target and target-only hand/toy analysis."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# Maintainer: guanboLu
 """Target-only hand/toy analysis on the shoulder-selected OC-SORT person.
 
 Person detection, shoulder selection and identity recovery remain in the copied
